@@ -1,0 +1,11 @@
+.challeng__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media screen and (min-width: 769px) {
+  .challeng__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

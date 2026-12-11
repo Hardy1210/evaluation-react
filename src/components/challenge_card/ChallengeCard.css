@@ -1,0 +1,6 @@
+.article__ch {
+  border: 1px solid var(--base);
+  min-width: 0;
+  padding: 0.7rem;
+  background-color: var(--cream);
+}
