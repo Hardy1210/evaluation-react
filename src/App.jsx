@@ -18,6 +18,9 @@ function App() {
 
   return (
     <>
+      <a href="#contenu" className="skip-link">
+        Aller au contenu
+      </a>
       <Header
         users={users}
         usersId={usersId}

@@ -10,7 +10,7 @@ export default function Header({ users, usersId, userActuel, onChangeUser }) {
       <div className="header__containerr">
         <div className="header__container">
           <h1 className="logo">E coda</h1>
-          <nav className="nav__container">
+          <nav role="navigation-principal" className="nav__container">
             <li>
               <NavLink to="/" className="li">
                 Tableau de bord
